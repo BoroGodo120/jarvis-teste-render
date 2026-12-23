@@ -1,0 +1,10 @@
+{
+  "name": "jarvis-teste-render",
+  "version": "1.0.0",
+  "description": "Teste de integracao Render",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
